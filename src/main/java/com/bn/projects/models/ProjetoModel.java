@@ -10,13 +10,13 @@ public class ProjetoModel {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    Long id;
+    private Long id;
     @Column(name = "ProjetoNome")
-    String nome;
+    private String nome;
     @Column(name = "ProjetoInicio")
-    LocalDate dataInicio;
+    private LocalDate dataInicio;
     @Column(name = "ProjetoFim")
-    LocalDate dataFim;
+    private LocalDate dataFim;
 
     public ProjetoModel() {
     }
